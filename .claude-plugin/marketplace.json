@@ -1,0 +1,16 @@
+{
+  "name": "skills",
+  "owner": {
+    "name": "hansou237"
+  },
+  "metadata": {
+    "description": "Skills Claude de @hansou237."
+  },
+  "plugins": [
+    {
+      "name": "academic-writing-style",
+      "source": "./plugins/academic-writing-style",
+      "description": "Rapports techniques et académiques bien écrits : structure, figures, bibliographie, style des phrases."
+    }
+  ]
+}
