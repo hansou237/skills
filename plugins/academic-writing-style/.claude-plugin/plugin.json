@@ -1,6 +1,8 @@
 {
   "name": "academic-writing-style",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Rapports techniques et académiques bien écrits : structure, figures, bibliographie, style des phrases.",
-  "author": { "name": "hansou237" }
+  "author": {
+    "name": "hansou237"
+  }
 }

@@ -1,6 +1,6 @@
 ---
 name: academic-writing-style
-description: Structure and style conventions for a polished academic/technical report (internship report, mission report, thesis, dissertation-style TP rendu) - title page, front matter, section structure, figure/table/equation conventions, bibliography, appendices, register and sentence-level style. Use when the user asks to write, restructure, or format a report that needs to look and read like a professional academic/technical document, not just answer questions inline. Not for short answers or casual writing.
+description: Structure and style conventions for any long-form written deliverable meant to be read, graded or handed over - academic and technical reports (internship or mission report, thesis, lab report/TP rendu) as well as studies and analyses (market study, feasibility study, audit, white paper, business report), in any language (rapport, étude de marché, mémoire, compte rendu, dossier). Covers title page, front matter, section structure, figure/table/equation conventions, bibliography, appendices, register and sentence-level style. Use whenever the user asks to write, restructure or format such a document (PDF, Word, LaTeX, Markdown), even if they never mention style. Not for short answers or casual writing.
 ---
 
 # Academic / technical report style
